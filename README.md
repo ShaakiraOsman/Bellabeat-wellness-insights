@@ -10,6 +10,12 @@ The Power BI dashboard explores daily activity, sleep patterns, sedentary behavi
 
 ![Bellabeat Wellness Insights Dashboard](Bellabeat%20Dashboard%20overview.png)
 
+### Business Insights
+
+The business insights page translates the analysis into practical opportunities and recommendations for Bellabeat.
+
+![Bellabeat Business Insights](Bellabeat%20insights%20page.png)
+
 ### Business task
 Identify trends in smart-device usage and wellness tracking, then use the findings to suggest ways Bellabeat could improve customer engagement, personalisation and its wellness offering.
 
