@@ -4,6 +4,12 @@
 ### Project overview
 This project analyses Fitbit fitness-tracker data to explore patterns in daily activity, sedentary behaviour and sleep. The aim is to translate observed smart-device usage patterns into practical product and marketing opportunities for Bellabeat.
 
+## Dashboard Preview
+
+The Power BI dashboard explores daily activity, sleep patterns, sedentary behaviour and calorie expenditure.
+
+![Bellabeat Wellness Insights Dashboard](bellabeat-dashboard-overview.webp)
+
 ### Business task
 Identify trends in smart-device usage and wellness tracking, then use the findings to suggest ways Bellabeat could improve customer engagement, personalisation and its wellness offering.
 
