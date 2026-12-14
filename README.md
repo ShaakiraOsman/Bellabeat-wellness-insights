@@ -8,7 +8,7 @@ This project analyses Fitbit fitness-tracker data to explore patterns in daily a
 
 The Power BI dashboard explores daily activity, sleep patterns, sedentary behaviour and calorie expenditure.
 
-![Bellabeat Wellness Insights Dashboard](bellabeat-dashboard-overview.webp)
+![Bellabeat Wellness Insights Dashboard](Bellabeat%20Dashboard%20overview.png)
 
 ### Business task
 Identify trends in smart-device usage and wellness tracking, then use the findings to suggest ways Bellabeat could improve customer engagement, personalisation and its wellness offering.
